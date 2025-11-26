@@ -1,0 +1,22 @@
+{
+  "name": "content-factory-agent",
+  "version": "1.0.0",
+  "description": "内容工厂Agent - 选题分析、内容创作、发布管理系统原型",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "内容工厂",
+    "AI创作",
+    "选题分析",
+    "内容管理",
+    "原型设计"
+  ],
+  "author": "内容工厂Agent团队",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
